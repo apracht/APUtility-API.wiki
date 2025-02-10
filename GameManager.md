@@ -1,4 +1,3 @@
-# GameManager
 _Inherits from Manager_
 
 ## Description
